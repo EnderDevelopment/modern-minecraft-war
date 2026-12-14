@@ -1,0 +1,23 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:projectile": {
+    "description": {
+      "identifier": "dunkelheitmod:smoke_projectile"
+    },
+    "component_groups": {},
+    "components": {
+      "minecraft:physics": {},
+      "minecraft:projectile": {
+        "on_hit": {
+          "impact_damage": { "damage": 0, "knockback": false },
+          "remove_on_hit": {},
+          "particle_on_hit": { "particle_type": "large_explosion" }
+        },
+        "power": 1.0,
+        "gravity": 0.05,
+        "anchor": 1
+      },
+      "minecraft:collision_box": { "width": 0.25, "height": 0.25 }
+    }
+  }
+}

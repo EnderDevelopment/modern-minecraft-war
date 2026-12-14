@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "dunkelheitmod:patrol_boat",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/dunkelheitmod_patrol_boat"
+      },
+      "geometry": {
+        "default": "geometry.dunkelheitmod_patrol_boat"
+      },
+      "render_controllers": ["controller.render.default"]
+    }
+  }
+}

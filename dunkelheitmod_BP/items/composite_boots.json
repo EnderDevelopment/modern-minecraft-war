@@ -1,0 +1,15 @@
+{
+  "format_version": [1, 1, 0],
+  "minecraft:item": {
+    "description": {
+      "identifier": "dunkelheitmod:composite_boots",
+      "menu_category": { "category": "equipment" }
+    },
+    "components": {
+      "minecraft:icon": "dunkelheitmod_composite_boots",
+      "minecraft:display_name": { "value": "Composite Boots" },
+      "minecraft:max_stack_size": 1,
+      "minecraft:wearable": { "slot": "slot.armor.feet", "protection": 2 }
+    }
+  }
+}

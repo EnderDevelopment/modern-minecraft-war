@@ -1,0 +1,18 @@
+{
+  "resource_pack_name": "dunkelheitmod",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "dunkelheitmod_military_flag": { "textures": "textures/items/dunkelheitmod_military_flag" },
+    "dunkelheitmod_military_radio": { "textures": "textures/items/dunkelheitmod_military_radio" },
+    "dunkelheitmod_base_flag": { "textures": "textures/items/dunkelheitmod_base_flag" },
+    "dunkelheitmod_drone_controller": { "textures": "textures/items/dunkelheitmod_drone_controller" },
+    "dunkelheitmod_battle_rifle": { "textures": "textures/items/dunkelheitmod_battle_rifle" },
+    "dunkelheitmod_pistol": { "textures": "textures/items/dunkelheitmod_pistol" },
+    "dunkelheitmod_grenade": { "textures": "textures/items/dunkelheitmod_grenade" },
+    "dunkelheitmod_smoke_grenade": { "textures": "textures/items/dunkelheitmod_smoke_grenade" },
+    "dunkelheitmod_composite_helmet": { "textures": "textures/items/dunkelheitmod_composite_helmet" },
+    "dunkelheitmod_ballistic_vest": { "textures": "textures/items/dunkelheitmod_ballistic_vest" },
+    "dunkelheitmod_composite_leggings": { "textures": "textures/items/dunkelheitmod_composite_leggings" },
+    "dunkelheitmod_composite_boots": { "textures": "textures/items/dunkelheitmod_composite_boots" }
+  }
+}

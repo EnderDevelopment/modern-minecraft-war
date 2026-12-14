@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "dunkelheitmod:enemy_infantry",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/dunkelheitmod_enemy_infantry"
+      },
+      "geometry": {
+        "default": "geometry.dunkelheitmod_soldier"
+      },
+      "render_controllers": ["controller.render.default"]
+    }
+  }
+}

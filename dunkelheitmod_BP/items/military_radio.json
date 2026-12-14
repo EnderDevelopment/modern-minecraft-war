@@ -1,0 +1,17 @@
+{
+  "format_version": [1, 1, 0],
+  "minecraft:item": {
+    "description": {
+      "identifier": "dunkelheitmod:military_radio",
+      "menu_category": { "category": "items" }
+    },
+    "components": {
+      "minecraft:icon": "dunkelheitmod_military_radio",
+      "minecraft:display_name": { "value": "Military Radio" },
+      "minecraft:max_stack_size": 1,
+      "minecraft:foil": true,
+      "minecraft:use_modifiers": { "use_duration": 1.0 },
+      "minecraft:food": { "nutrition": 0, "saturation_modifier": 0.0, "can_always_eat": true }
+    }
+  }
+}

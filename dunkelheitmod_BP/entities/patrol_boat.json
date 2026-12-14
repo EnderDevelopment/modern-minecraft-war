@@ -1,0 +1,46 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "dunkelheitmod:patrol_boat",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "components": {
+      "minecraft:type_family": { "family": ["player_faction", "navy", "vehicle", "army_unit", "mob"] },
+      "minecraft:nameable": {},
+      "minecraft:health": { "value": 90, "max": 90 },
+      "minecraft:movement": { "value": 0.3 },
+      "minecraft:physics": {},
+      "minecraft:pushable": { "is_pushable": false },
+      "minecraft:collision_box": { "width": 1.8, "height": 0.9 },
+      "minecraft:navigation.generic": { "can_swim": true, "can_walk": false, "can_sink": false },
+      "minecraft:movement.basic": {},
+      "minecraft:underwater_movement": { "value": 0.12 },
+      "minecraft:despawn": { "despawn_from_distance": {} },
+      "minecraft:shooter": {
+        "projectiles": [
+          { "def": "dunkelheitmod:heavy_bullet", "power": 2.0, "gravity": 0.01, "sound": "bow" }
+        ]
+      },
+      "minecraft:behavior.nearest_attackable_target": {
+        "priority": 1,
+        "entity_types": [
+          { "filters": { "test": "is_family", "subject": "other", "value": "enemy_faction" }, "max_dist": 30 }
+        ]
+      },
+      "minecraft:behavior.hurt_by_target": { "priority": 1 },
+      "minecraft:behavior.random_swim": { "priority": 4 },
+      "minecraft:behavior.random_look_around": { "priority": 7 },
+      "minecraft:rideable": {
+        "seat_count": 2,
+        "family_types": ["minecraft:player", "player_faction"],
+        "seats": [
+          { "position": [0.0, 0.5, 0.2] },
+          { "position": [0.0, 0.5, -0.6] }
+        ]
+      }
+    }
+  }
+}

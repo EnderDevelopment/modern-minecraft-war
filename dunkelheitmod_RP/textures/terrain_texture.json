@@ -1,0 +1,14 @@
+{
+  "resource_pack_name": "dunkelheitmod",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "dunkelheitmod_worktable": {
+      "textures": "textures/blocks/dunkelheitmod_worktable"
+    },
+    "dunkelheitmod_weapon_table": {
+      "textures": "textures/blocks/dunkelheitmod_weapon_table"
+    }
+  }
+}

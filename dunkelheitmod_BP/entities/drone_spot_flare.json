@@ -1,0 +1,23 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:projectile": {
+    "description": {
+      "identifier": "dunkelheitmod:drone_spot_flare"
+    },
+    "component_groups": {},
+    "components": {
+      "minecraft:physics": {},
+      "minecraft:projectile": {
+        "on_hit": {
+          "impact_damage": { "damage": 0 },
+          "remove_on_hit": {},
+          "particle_on_hit": { "particle_type": "sonic_explosion" }
+        },
+        "power": 0.8,
+        "gravity": 0.04,
+        "anchor": 1
+      },
+      "minecraft:collision_box": { "width": 0.25, "height": 0.25 }
+    }
+  }
+}

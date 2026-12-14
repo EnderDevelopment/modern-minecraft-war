@@ -1,0 +1,19 @@
+{
+  "format_version": [1, 1, 0],
+  "minecraft:block": {
+    "description": {
+      "identifier": "dunkelheitmod:weapon_table",
+      "menu_category": { "category": "construction" }
+    },
+    "components": {
+      "minecraft:display_name": "Weapon Table",
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "material_instances": {
+        "*": { "texture": "dunkelheitmod_weapon_table", "render_method": "opaque" }
+      },
+      "minecraft:destructible_by_mining": { "seconds_to_destroy": 2.0 },
+      "minecraft:destructible_by_explosion": { "explosion_resistance": 6.0 },
+      "minecraft:light_dampening": 15
+    }
+  }
+}

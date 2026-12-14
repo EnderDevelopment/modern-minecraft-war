@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:client_entity": {
+    "description": {
+     "identifier": "dunkelheitmod:enemy_officer",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/dunkelheitmod_enemy_officer"
+      },
+      "geometry": {
+        "default": "geometry.dunkelheitmod_soldier"
+      },
+      "render_controllers": ["controller.render.default"]
+    }
+  }
+}

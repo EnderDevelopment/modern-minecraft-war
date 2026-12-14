@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "dunkelheitmod:apc_vehicle",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/dunkelheitmod_apc"
+      },
+      "geometry": {
+        "default": "geometry.dunkelheitmod_apc"
+      },
+      "render_controllers": ["controller.render.default"]
+    }
+  }
+}

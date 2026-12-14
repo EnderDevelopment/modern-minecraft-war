@@ -1,0 +1,24 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:projectile": {
+    "description": {
+      "identifier": "dunkelheitmod:bullet"
+    },
+    "component_groups": {},
+    "components": {
+      "minecraft:physics": {},
+      "minecraft:projectile": {
+        "on_hit": {
+          "impact_damage": { "damage": 6, "knockback": false },
+          "remove_on_hit": {},
+          "particle_on_hit": { "particle_type": "iconcrack" }
+        },
+        "power": 1.5,
+        "gravity": 0.02,
+        "anchor": 1,
+        "offset": [0, -0.1, 0]
+      },
+      "minecraft:collision_box": { "width": 0.25, "height": 0.25 }
+    }
+  }
+}

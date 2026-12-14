@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "dunkelheitmod:scout_drone",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/dunkelheitmod_scout_drone"
+      },
+      "geometry": {
+        "default": "geometry.dunkelheitmod_drone"
+      },
+      "render_controllers": ["controller.render.default"]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "format_version": [1, 1, 0],
+  "minecraft:item": {
+    "description": {
+      "identifier": "dunkelheitmod:drone_controller",
+      "menu_category": { "category": "items" }
+    },
+    "components": {
+      "minecraft:icon": "dunkelheitmod_drone_controller",
+      "minecraft:display_name": { "value": "Drone Controller" },
+      "minecraft:max_stack_size": 1,
+      "minecraft:use_modifiers": { "use_duration": 1.0 },
+      "minecraft:food": { "nutrition": 0, "saturation_modifier": 0.0, "can_always_eat": true }
+    }
+  }
+}

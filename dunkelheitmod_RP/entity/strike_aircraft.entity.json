@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "dunkelheitmod:strike_aircraft",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/dunkelheitmod_strike_aircraft"
+      },
+      "geometry": {
+        "default": "geometry.dunkelheitmod_strike_aircraft"
+      },
+      "render_controllers": ["controller.render.default"]
+    }
+  }
+}
